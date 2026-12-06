@@ -7,10 +7,49 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-<!-- markdownlint-disable MD024 -->
-<!-- markdownlint-disable MD013 -->
-
 ## [Unreleased]
+
+## [11.0.6] - 2026-12-05
+
+### Changed
+
+- Simplified the release process by delegating logic to a centralized workflow, enabling easier management and aligning with best practices for workflow reuse. [590c83df](https://github.com/electrocucaracha/ai-changelog/commit/590c83df9bc1b3c7e04447ba5bdda7ba91baaa1d)
+
+## [11.0.5] - 2026-12-05
+
+### Changed
+
+- Simplified the linter job configuration by switching to a reusable workflow from the `electrocucaracha/gh-workflows` repository, preserving project-specific linter disables and reducing maintenance efforts. [f33d272f](https://github.com/electrocucaracha/ai-changelog/commit/f33d272f1256ce628f24ce4a0ebd0aa3c16e6e1f)
+
+## [11.0.4] - 2026-12-05
+
+### Changed
+
+- Updated dependencies and workflow templates to their latest releases, ensuring better compatibility, incorporating bugfixes and new features, and maintaining security across the project. [9143f81c](https://github.com/electrocucaracha/ai-changelog/commit/9143f81c01d382ea221abbaa37067ebc626d7a0e)
+
+## [11.0.3] - 2026-12-04
+
+### Changed
+
+- Updated the dependencies of the project to use the latest versions of the `coverage`, `uv`, and `ollama` libraries. [3ba3ba11](https://github.com/electrocucaracha/ai-changelog/commit/3ba3ba11398fd17c0d94fe857a48aeec65f23413)
+
+## [11.0.2] - 2026-11-29
+
+### Changed
+
+- Updated several dependencies to their latest versions, including uv, failed-build-issue-action, and charset-normalizer, now at 10.4.0, 1.4.0, and 3.5.3 respectively. [4beb5629](https://github.com/electrocucaracha/ai-changelog/commit/4beb5629faae4cd7c55c57159984c6ddac219ac7)
+
+## [11.0.1] - 2026-11-20
+
+### Changed
+
+- Upgraded several packages to their latest versions, including grpcio, httpcore2, httpx2, huggingface-hub, librt, and filelock, and updated the setup-go and update workflows to use the latest versions of go and update.yml. [74ea97d8](https://github.com/electrocucaracha/ai-changelog/commit/74ea97d80959f90970bca7ca7163c1efd9d41985)
+
+## [11.0.0] - 2026-11-15
+
+### Removed
+
+- Hardened the project's changelog by replacing commit URLs with public links, ensuring sensitive credentials are not exposed and preserving accessibility for all users. [6bd551a8](https://github.com/electrocucaracha/ai-changelog/commit/6bd551a81732f72d25c45aee163b7c51b56580c4)
 
 ## [10.16.1] - 2026-11-15
 

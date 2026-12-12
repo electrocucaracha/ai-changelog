@@ -307,7 +307,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- Optimized test coverage for AI provider functionality by adding parameterized tests for model pull behavior, retry logic, and token usage accounting, and by verifying ollama base URL parsing, tags endpoint filtering, and debug log capitalization, while also protecting the summarize_diff system prompt hash against subtle mutations and refactoring main tests to share non-interactive output capture logic. [54901b8e](https://github.com/electrocucaracha/ai-changelog/commit/54901b8e8bc79262ee2a60f39442b9c84f6c8fa4)
+- Optimized test coverage for AI provider functionality by adding parameterized tests for model pull behavior, retry logic, and token usage accounting,
+  and by verifying ollama base URL parsing, tags endpoint filtering, and debug log capitalization,
+  while also protecting the summarize_diff system prompt hash against subtle mutations and refactoring main tests to share non-interactive output capture logic.
+  [54901b8e](https://github.com/electrocucaracha/ai-changelog/commit/54901b8e8bc79262ee2a60f39442b9c84f6c8fa4)
 
 ## [10.0.2] - 2026-08-22
 

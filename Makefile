@@ -65,6 +65,9 @@ fmt: clean
 	textlint . --fix
 	command -v prettier > /dev/null || npm install prettier
 	npx prettier . --write
+	find . -type d \( -name .git -o -name node_modules \) -prune -o \
+		-type f \( -name '*.md' -o -name '*.mdown' -o -name '*.markdown' \) \
+		-print0 | xargs -0 npx --yes markdownlint-cli@0.50.1
 	command -v uvx > /dev/null || curl -LsSf https://astral.sh/uv/install.sh | sh
 	uvx tox -e lint
 	$(MAKE) lock-check

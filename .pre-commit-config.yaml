@@ -39,10 +39,12 @@ repos:
         args: ["-v", "-iE006", "-iE005,E042,E043"]
         files: .*\.sh
         exclude: ".tox/.*"
-  - repo: https://github.com/igorshubovych/markdownlint-cli
-    rev: v0.50.1
+  - repo: local
     hooks:
       - id: markdownlint
+        name: markdownlint
+        entry: npx --yes markdownlint-cli@0.50.1
+        language: system
         files: \.(md|mdown|markdown)$
   - repo: https://github.com/google/yamlfmt
     rev: v0.21.0
@@ -53,7 +55,7 @@ repos:
     hooks:
       - id: codespell
   - repo: https://github.com/electrocucaracha/ai-prepare-commit-msg
-    rev: v20.16.4
+    rev: v20.18.1
     hooks:
       - id: ai-prepare-commit
         name: generate commit message with AI

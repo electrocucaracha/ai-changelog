@@ -37,6 +37,16 @@ EOF
 if ! command -v uvx >/dev/null; then
     curl -LsSf https://astral.sh/uv/install.sh | sh
 fi
+uv_version="$(uvx --upgrade --from uv uv --version | awk '{print $2}')"
+if [[ ! ${uv_version} =~ ^[0-9]+(\.[0-9]+)+$ ]]; then
+    echo "Unable to determine uv version: ${uv_version}" >&2
+    exit 1
+fi
+if ! grep -q 'uv==[0-9][0-9.]*' .pre-commit-config.yaml; then
+    echo "Unable to find the pinned uv dependency" >&2
+    exit 1
+fi
+sed -i "s|uv==[0-9][0-9.]*|uv==${uv_version}|" .pre-commit-config.yaml
 uv sync --upgrade --all-extras
 uvx pre-commit autoupdate
 uv run --no-project --with git+https://github.com/electrocucaracha/gh-updater.git gh-updater .

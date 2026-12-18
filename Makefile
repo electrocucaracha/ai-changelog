@@ -92,6 +92,7 @@ clean:
 	find . -type f -name '*.pyc' -exec rm -f {} + 2>/dev/null || true
 	find . -type f -name '*.pyo' -exec rm -f {} + 2>/dev/null || true
 	find . -type f -name '*.pyd' -exec rm -f {} + 2>/dev/null || true
+	rm -rf .venv
 	@echo "Clean complete!"
 
 .PHONY: run
